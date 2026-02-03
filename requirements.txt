@@ -1,0 +1,9 @@
+pocket-tts
+torch
+numpy
+soundfile
+fastapi
+uvicorn
+pydantic
+python-multipart
+slowapi
